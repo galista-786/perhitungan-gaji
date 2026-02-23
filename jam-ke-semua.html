@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <!-- SEO BASIC -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Gaji Per Jam ke Harian, Mingguan, Bulanan | Taaho Tools</title>
+
+    <meta name="description"
+        content="Hitung dan konversi gaji per jam menjadi gaji harian, mingguan, dan bulanan. Mudah, akurat, dan sesuai standar kerja Indonesia. Cocok untuk freelancer, part-time, dan pekerja harian.">
+
+    <meta name="keywords"
+        content="kalkulator gaji per jam, hitung gaji per jam, gaji per jam ke bulanan, gaji per jam ke harian, konversi gaji jam, kalkulator upah, kalkulator gaji indonesia, taaho tools">
+
+    <meta name="author" content="Taaho Tools">
+
+    <!-- OPEN GRAPH (UNTUK SHARE SOSMED) -->
+    <meta property="og:title" content="Kalkulator Gaji Per Jam → Harian, Mingguan, Bulanan | Taaho Tools">
+    <meta property="og:description"
+        content="Konversikan gaji per jam Anda ke bentuk harian, mingguan, dan bulanan secara otomatis. Mudah digunakan dan akurat.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://taaho.id/jam-ke-semua.html">
+    <meta property="og:image" content="https://taaho.id/assets/img/thumbnail-jam-ke-semua.png">
+
+    <!-- TWITTER CARD -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Kalkulator Gaji Per Jam → Semua | Taaho Tools">
+    <meta name="twitter:description" content="Hitung gaji per jam ke harian, mingguan, dan bulanan secara instan.">
+    <meta name="twitter:image" content="https://taaho.id/assets/img/thumbnail-jam-ke-semua.png">
+
+    <!-- STRUCTURED DATA JSON-LD (GOOGLE SEARCH) -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Kalkulator Gaji Per Jam",
+  "url": "https://taaho.id/jam-ke-semua.html",
+  "description": "Kalkulator untuk mengubah gaji per jam menjadi gaji harian, mingguan, dan bulanan.",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "creator": {
+    "@type": "Organization",
+    "name": "Taaho Tools",
+    "url": "https://taaho.id"
+  }
+}
+</script>
+
+    <!-- CANONICAL URL -->
+    <link rel="canonical" href="https://taaho.id/jam-ke-semua.html">
+
+    <!-- FAVICON -->
+    <link rel="icon" type="image/png" href="icon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --primary-brown: #8B4513;
+            --light-brown: #A0522D;
+            --dark-brown: #654321;
+            --contrast-cream: #FFF8DC;
+            --contrast-gold: #D4AF37;
+            --contrast-teal: #20B2AA;
+            --light-gray: #F5F5F5;
+            --dark-gray: #333333;
+            --white: #FFFFFF;
+            --shadow: 0 4px 12px rgba(139, 69, 19, 0.15);
+            --overtime-orange: #FF9800;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--light-gray);
+            color: var(--dark-gray);
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(to right, var(--primary-brown), var(--dark-brown));
+            color: var(--white);
+            padding: 1.5rem 0;
+            box-shadow: var(--shadow);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo i {
+            font-size: 2.2rem;
+            color: var(--contrast-gold);
+        }
+
+        .logo h1 {
+            font-size: 1.8rem;
+            font-weight: 700;
+        }
+
+        .logo span {
+            color: var(--contrast-gold);
+        }
+
+        .tagline {
+            font-size: 1rem;
+            opacity: 0.9;
+            margin-top: 5px;
+        }
+
+        /* Navigation */
+        .main-nav {
+            background-color: var(--light-brown);
+            padding: 0.8rem 0;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 500;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            transition: background-color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+
+        .nav-links a.active {
+            background-color: var(--contrast-gold);
+            color: var(--dark-brown);
+        }
+
+        /* Main Content */
+        main {
+            flex: 1;
+            padding: 3rem 0;
+        }
+
+        .page-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .page-header h2 {
+            color: var(--dark-brown);
+            font-size: 2.2rem;
+            margin-bottom: 1rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .page-header h2:after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 4px;
+            background-color: var(--contrast-teal);
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 2px;
+        }
+
+        .page-header p {
+            max-width: 700px;
+            margin: 1rem auto 0;
+            color: var(--dark-gray);
+            font-size: 1.1rem;
+        }
+
+        /* Calculator Container */
+        .calculator-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        @media (max-width: 992px) {
+            .calculator-container {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+        }
+
+        /* Form Section */
+        .form-section {
+            background-color: var(--white);
+            border-radius: 12px;
+            padding: 2.5rem;
+            box-shadow: var(--shadow);
+        }
+
+        .form-section h3 {
+            color: var(--dark-brown);
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.8rem;
+            border-bottom: 2px solid var(--contrast-cream);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--dark-brown);
+            font-weight: 500;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--contrast-teal);
+            box-shadow: 0 0 0 3px rgba(32, 178, 170, 0.1);
+        }
+
+        .input-with-icon {
+            position: relative;
+        }
+
+        .input-icon {
+            position: absolute;
+            left: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--primary-brown);
+        }
+
+        .input-with-icon .form-control {
+            padding-left: 45px;
+        }
+
+        /* Quick Fill Options */
+        .quick-fill-options {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 1.5rem;
+        }
+
+        .quick-fill-btn {
+            padding: 8px 15px;
+            background-color: var(--contrast-cream);
+            border: 1px solid var(--primary-brown);
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+        }
+
+        .quick-fill-btn:hover {
+            background-color: var(--primary-brown);
+            color: var(--white);
+        }
+
+        /* Info Box */
+        .info-box {
+            background-color: var(--contrast-cream);
+            border-left: 4px solid var(--contrast-teal);
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 0 8px 8px 0;
+            font-size: 0.95rem;
+        }
+
+        .info-box h4 {
+            color: var(--dark-brown);
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        /* Button */
+        .btn {
+            display: inline-block;
+            background-color: var(--primary-brown);
+            color: var(--white);
+            padding: 12px 30px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.3s ease;
+            border: none;
+            cursor: pointer;
+            text-align: center;
+        }
+
+        .btn:hover {
+            background-color: var(--light-brown);
+        }
+
+        .btn-block {
+            width: 100%;
+            padding: 14px;
+            font-size: 1.1rem;
+        }
+
+        .btn-calculate {
+            background-color: var(--contrast-teal);
+        }
+
+        .btn-calculate:hover {
+            background-color: #1a9c96;
+        }
+
+        /* Result Section */
+        .result-section {
+            background-color: var(--white);
+            border-radius: 12px;
+            padding: 2.5rem;
+            box-shadow: var(--shadow);
+        }
+
+        .result-section h3 {
+            color: var(--dark-brown);
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.8rem;
+            border-bottom: 2px solid var(--contrast-cream);
+        }
+
+        .result-placeholder {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 300px;
+            color: #888;
+            text-align: center;
+        }
+
+        .result-placeholder i {
+            font-size: 4rem;
+            color: #ddd;
+            margin-bottom: 1rem;
+        }
+
+        /* Results Display */
+        .results-container {
+            display: none;
+        }
+
+        .salary-pyramid {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 2rem;
+        }
+
+        .pyramid-level {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            padding: 1.2rem;
+            margin-bottom: 0.5rem;
+            border-radius: 8px;
+            transition: transform 0.3s ease;
+        }
+
+        .pyramid-level:hover {
+            transform: translateX(5px);
+        }
+
+        .level-hourly {
+            background-color: rgba(32, 178, 170, 0.1);
+            border-left: 4px solid var(--contrast-teal);
+        }
+
+        .level-daily {
+            background-color: rgba(139, 69, 19, 0.1);
+            border-left: 4px solid var(--primary-brown);
+        }
+
+        .level-weekly {
+            background-color: rgba(212, 175, 55, 0.1);
+            border-left: 4px solid var(--contrast-gold);
+        }
+
+        .level-monthly {
+            background-color: rgba(255, 152, 0, 0.1);
+            border-left: 4px solid var(--overtime-orange);
+        }
+
+        .level-label {
+            font-weight: 600;
+            color: var(--dark-gray);
+            min-width: 120px;
+        }
+
+        .level-value {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--dark-brown);
+            text-align: right;
+            flex: 1;
+        }
+
+        .level-detail {
+            font-size: 0.9rem;
+            color: #666;
+            margin-top: 0.3rem;
+            text-align: right;
+        }
+
+        /* Calculation Details */
+        .calculation-details {
+            background-color: var(--contrast-cream);
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .calculation-details h4 {
+            color: var(--dark-brown);
+            margin-bottom: 1rem;
+        }
+
+        .detail-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.5rem 0;
+            border-bottom: 1px dashed #ddd;
+        }
+
+        .detail-row:last-child {
+            border-bottom: none;
+        }
+
+        /* Overtime Section */
+        .overtime-section {
+            background-color: var(--white);
+            border-radius: 12px;
+            padding: 2.5rem;
+            margin-top: 2rem;
+            box-shadow: var(--shadow);
+        }
+
+        .overtime-section h3 {
+            color: var(--dark-brown);
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.8rem;
+            border-bottom: 2px solid var(--overtime-orange);
+        }
+
+        .overtime-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .overtime-item {
+            background-color: #FFF3E0;
+            padding: 1.5rem;
+            border-radius: 8px;
+            border: 1px solid #FFE0B2;
+        }
+
+        .overtime-rate {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--overtime-orange);
+            margin-bottom: 0.5rem;
+        }
+
+        .overtime-label {
+            font-weight: 600;
+            color: var(--dark-brown);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Tips Section */
+        .tips-section {
+            background-color: var(--contrast-cream);
+            border-radius: 12px;
+            padding: 2.5rem;
+            margin-top: 2rem;
+            box-shadow: var(--shadow);
+        }
+
+        .tips-section h3 {
+            color: var(--dark-brown);
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.8rem;
+            border-bottom: 2px solid var(--primary-brown);
+        }
+
+        .tips-list {
+            list-style: none;
+        }
+
+        .tips-list li {
+            margin-bottom: 1.2rem;
+            padding-left: 2.5rem;
+            position: relative;
+        }
+
+        .tips-list li:before {
+            content: '⏱️';
+            position: absolute;
+            left: 0;
+            top: 0;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark-brown);
+            color: var(--white);
+            padding: 2.5rem 0 1.5rem;
+            margin-top: auto;
+        }
+
+        .footer-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 30px;
+            margin-bottom: 2rem;
+        }
+
+        .footer-column {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .footer-column h4 {
+            color: var(--contrast-gold);
+            margin-bottom: 1.2rem;
+            font-size: 1.2rem;
+        }
+
+        .footer-column ul {
+            list-style: none;
+        }
+
+        .footer-column ul li {
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-column a {
+            color: var(--contrast-cream);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-column a:hover {
+            color: var(--contrast-teal);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+                gap: 20px;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 1rem;
+            }
+
+            .page-header h2 {
+                font-size: 1.8rem;
+            }
+
+            .form-section,
+            .result-section,
+            .overtime-section,
+            .tips-section {
+                padding: 1.5rem;
+            }
+
+            .pyramid-level {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .level-value,
+            .level-detail {
+                text-align: left;
+                width: 100%;
+                margin-top: 0.5rem;
+            }
+
+            .footer-content {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-calculator"></i>
+                    <div>
+                        <h1>Taaho <span>Tools</span></h1>
+                        <p class="tagline">Kalkulator Gaji & THR Indonesia</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="container">
+            <ul class="nav-links">
+                <li><a href="index.php">Beranda</a></li>
+                <li><a href="tentang-kami.html">Tentang Kami</a></li>
+                <li><a href="kebijakan-privasi.html">Kebijakan Privasi</a></li>
+                <li><a href="syarat-penggunaan.html">Syarat Penggunaan</a></li>
+                <li><a href="kontak.php">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container">
+        <div class="page-header">
+            <h2 style="margin-top: 20px;">Kalkulator Gaji Per Jam → Semua</h2>
+            <p>Konversikan gaji per jam Anda ke bentuk harian, mingguan, dan bulanan. Ideal untuk pekerja paruh waktu,
+                freelancer, atau menghitung upah lembur.</p>
+        </div>
+
+        <div class="calculator-container">
+            <!-- Form Input Section -->
+            <div class="form-section">
+                <h3><i class="fas fa-edit"></i> Masukkan Data Gaji Per Jam</h3>
+
+                <div class="form-group">
+                    <label for="gajiJam">Gaji Per Jam (Rp)</label>
+                    <div class="input-with-icon">
+                        <i class="fas fa-money-bill-wave input-icon"></i>
+                        <input type="text" id="gajiJam" class="form-control" placeholder="Contoh: 25.000" required>
+                    </div>
+                    <small class="result-detail">Masukkan upah yang Anda terima per jam kerja</small>
+                </div>
+
+                <div class="quick-fill-options">
+                    <div class="quick-fill-btn" onclick="document.getElementById('gajiJam').value = '15000'">Rp 15.000
+                    </div>
+                    <div class="quick-fill-btn" onclick="document.getElementById('gajiJam').value = '20000'">Rp 20.000
+                    </div>
+                    <div class="quick-fill-btn" onclick="document.getElementById('gajiJam').value = '25000'">Rp 25.000
+                    </div>
+                    <div class="quick-fill-btn" onclick="document.getElementById('gajiJam').value = '30000'">Rp 30.000
+                    </div>
+                    <div class="quick-fill-btn" onclick="document.getElementById('gajiJam').value = '50000'">Rp 50.000
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="jamPerHari">Jam Kerja per Hari</label>
+                    <div class="input-with-icon">
+                        <i class="fas fa-clock input-icon"></i>
+                        <input type="number" id="jamPerHari" class="form-control" value="8" min="1" max="24">
+                    </div>
+                    <small class="result-detail">Standar: 8 jam kerja per hari (40 jam/minggu)</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="hariPerBulan">Hari Kerja per Bulan</label>
+                    <div class="input-with-icon">
+                        <i class="fas fa-calendar-alt input-icon"></i>
+                        <input type="number" id="hariPerBulan" class="form-control" value="22" min="1" max="31">
+                    </div>
+                    <small class="result-detail">Standar: 22 hari kerja per bulan</small>
+                </div>
+
+                <div class="info-box">
+                    <h4><i class="fas fa-info-circle"></i> Tips Menghitung Gaji Per Jam</h4>
+                    <p>Untuk pekerja paruh waktu atau freelancer, pastikan Anda menghitung dengan benar jam kerja yang
+                        dilakukan. Hitung juga waktu persiapan, perjalanan, dan administrasi jika termasuk dalam lingkup
+                        pekerjaan.</p>
+                </div>
+
+                <button type="button" onclick="hitung()" class="btn btn-block btn-calculate">
+                    <i class="fas fa-calculator"></i> Hitung Konversi Gaji
+                </button>
+            </div>
+
+            <!-- Result Section -->
+            <div class="result-section">
+                <h3><i class="fas fa-chart-line"></i> Hasil Perhitungan</h3>
+
+                <div id="resultPlaceholder" class="result-placeholder">
+                    <i class="fas fa-chart-bar"></i>
+                    <h4>Hasil akan ditampilkan di sini</h4>
+                    <p>Masukkan data gaji per jam Anda dan klik tombol "Hitung Konversi Gaji"</p>
+                </div>
+
+                <div id="resultsContainer" class="results-container">
+                    <div class="salary-pyramid">
+                        <div class="pyramid-level level-hourly">
+                            <div class="level-label">Per Jam</div>
+                            <div>
+                                <div class="level-value" id="resultPerJam">Rp 0</div>
+                                <div class="level-detail" id="detailPerJam">Gaji dasar per jam</div>
+                            </div>
+                        </div>
+
+                        <div class="pyramid-level level-daily">
+                            <div class="level-label">Per Hari</div>
+                            <div>
+                                <div class="level-value" id="resultPerHari">Rp 0</div>
+                                <div class="level-detail" id="detailPerHari">Berdasarkan <span id="jamHarian">0</span>
+                                    jam/hari</div>
+                            </div>
+                        </div>
+
+                        <div class="pyramid-level level-weekly">
+                            <div class="level-label">Per Minggu</div>
+                            <div>
+                                <div class="level-value" id="resultPerMinggu">Rp 0</div>
+                                <div class="level-detail" id="detailPerMinggu">Berdasarkan <span
+                                        id="hariMingguan">0</span> hari/minggu</div>
+                            </div>
+                        </div>
+
+                        <div class="pyramid-level level-monthly">
+                            <div class="level-label">Per Bulan</div>
+                            <div>
+                                <div class="level-value" id="resultPerBulan">Rp 0</div>
+                                <div class="level-detail" id="detailPerBulan">Berdasarkan <span
+                                        id="hariBulanan">0</span> hari/bulan</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="calculation-details">
+                        <h4><i class="fas fa-calculator"></i> Detail Perhitungan</h4>
+                        <div class="detail-row">
+                            <span>Gaji per jam:</span>
+                            <span id="calcGajiJam">Rp 0</span>
+                        </div>
+                        <div class="detail-row">
+                            <span>× Jam per hari:</span>
+                            <span id="calcJamHari">0 jam</span>
+                        </div>
+                        <div class="detail-row">
+                            <span>= Gaji per hari:</span>
+                            <span id="calcGajiHari">Rp 0</span>
+                        </div>
+                        <div class="detail-row">
+                            <span>× Hari per bulan:</span>
+                            <span id="calcHariBulan">0 hari</span>
+                        </div>
+                        <div class="detail-row">
+                            <span>= Gaji per bulan:</span>
+                            <span id="calcGajiBulan">Rp 0</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tips Section -->
+        <div class="tips-section" style="margin-bottom: 40px;">
+            <h3><i class="fas fa-lightbulb"></i> Tips untuk Pekerja Berbasis Jam</h3>
+
+            <ul class="tips-list">
+                <li><strong>Catat jam kerja dengan teliti:</strong> Gunakan aplikasi pencatat waktu atau buat log harian
+                    untuk mencatat semua jam kerja yang dilakukan, termasuk meeting dan komunikasi terkait pekerjaan.
+                </li>
+
+                <li><strong>Negosiasikan rate yang sesuai:</strong> Lakukan riset terlebih dahulu tentang standar upah
+                    per jam untuk posisi dan pengalaman Anda sebelum bernegosiasi dengan klien atau perusahaan.</li>
+
+                <li><strong>Pisahkan biaya operasional:</strong> Jika Anda freelancer, hitung dan pisahkan biaya
+                    operasional (perangkat, software, internet) dari penghasilan bersih Anda.</li>
+
+                <li><strong>Perhatikan hak lembur:</strong> Pahami hak Anda terkait lembur. Bekerja lebih dari 40 jam
+                    per minggu atau 8 jam per hari biasanya berhak mendapatkan upah lembur.</li>
+
+                <li><strong>Rencanakan untuk masa tidak bekerja:</strong> Karena pekerjaan berbasis jam bisa fluktuatif,
+                    sisihkan sebagian penghasilan untuk masa-masa sepi atau tidak ada pekerjaan.</li>
+
+                <li><strong>Kelola pajak dengan baik:</strong> Pahami kewajiban pajak Anda sebagai pekerja berbasis jam.
+                    Simpan bukti pembayaran dan pengeluaran untuk keperluan pelaporan pajak.</li>
+            </ul>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>Taaho Tools</h4>
+                    <p>Platform kalkulator gaji dan THR terlengkap di Indonesia. Memberikan solusi perhitungan yang
+                        akurat dan mudah digunakan.</p>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Kalkulator</h4>
+                    <ul>
+                        <li><a href="bulan-ke-semua.html">Konversi Gaji Bulanan</a></li>
+                        <li><a href="hari-ke-semua.html">Konversi Gaji Harian</a></li>
+                        <li><a href="jam-ke-semua.html">Konversi Gaji Per Jam</a></li>
+                        <li><a href="hitung-thr.html">Kalkulator THR</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Informasi</h4>
+                    <ul>
+                        <li><a href="tentang-kami.html">Tentang Kami</a></li>
+                        <li><a href="kebijakan-privasi.html">Kebijakan Privasi</a></li>
+                        <li><a href="syarat-penggunaan.html">Syarat Penggunaan</a></li>
+                        <li><a href="kontak.php">Kontak</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <p>&copy; 2025 Taaho Tools. Dibuat oleh <a href="https://taaho.id/"
+                        style="text-decoration: none; color: #FFD700;">Galista Haidir | Taaho.id</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // ======= Helpers =======
+            function formatRibuan(angkaStr) {
+                if (!angkaStr) return "";
+                const onlyDigits = String(angkaStr).replace(/\D/g, "");
+                return onlyDigits.replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+            }
+
+            function getAngkaBersih(str) {
+                if (!str) return 0;
+                return parseInt(String(str).replace(/\./g, "").replace(/\D/g, "")) || 0;
+            }
+
+            function safeSetText(id, text) {
+                const el = document.getElementById(id);
+                if (el) el.textContent = text;
+            }
+
+            // ======= Element refs =======
+            const gajiInput = document.getElementById('gajiJam');
+            const jamPerHariInput = document.getElementById('jamPerHari');
+            const hariPerBulanInput = document.getElementById('hariPerBulan');
+
+            // safety: jika elemen tidak ada, hentikan
+            if (!gajiInput || !jamPerHariInput || !hariPerBulanInput) return;
+
+            // ======= Format saat mengetik / paste =======
+            gajiInput.addEventListener('input', function (e) {
+                const pos = this.selectionStart;
+                const raw = this.value;
+                const clean = raw.replace(/\D/g, "");
+                this.value = formatRibuan(clean);
+
+                // coba kembalikan posisi cursor -- hitungan sederhana
+                try {
+                    // setSelectionRange bisa gagal di beberapa browser jika element tidak fokus
+                    this.setSelectionRange(pos, pos);
+                } catch (err) { /* ignore */ }
+            });
+
+            // pasting: format setelah paste (agar paste non-digit juga ditangani)
+            gajiInput.addEventListener('paste', function (e) {
+                setTimeout(() => {
+                    this.value = formatRibuan(this.value);
+                }, 0);
+            });
+
+            // ======= Quick-fill: isi terformat dan trigger input =======
+            // quick-fill di HTML menggunakan onclick yang langsung isi value string (mis. '15000').
+            // agar konsisten, kita override behavior: cari semua elemen dengan class quick-fill-btn
+            document.querySelectorAll('.quick-fill-btn').forEach(btn => {
+                btn.addEventListener('click', function () {
+                    // ambil teks angka dari tombol (boleh juga pakai data-value)
+                    // tombolmu sekarang set value ke '15000' dalam onclick, tapi kita override:
+                    // jika tombol punya atribut data-value gunakan itu, kalau tidak ambil angka dari innerText
+                    let val = this.getAttribute('data-value') || (this.textContent || "").replace(/\D/g, "");
+                    gajiInput.value = formatRibuan(val);
+                    // trigger input agar listener formatting & possible autosave berjalan
+                    gajiInput.dispatchEvent(new Event('input', { bubbles: true }));
+                });
+            });
+
+            // ======= Fungsi hitung (global) =======
+            window.hitung = function () {
+                const gajiJam = getAngkaBersih(gajiInput.value);
+                const jamPerHari = parseFloat(jamPerHariInput.value) || 0;
+                const hariPerBulan = parseFloat(hariPerBulanInput.value) || 0;
+
+                if (!gajiJam || !jamPerHari || !hariPerBulan) {
+                    alert("Mohon isi semua data.");
+                    return;
+                }
+
+                if (gajiJam <= 0 || jamPerHari <= 0 || hariPerBulan <= 0) {
+                    alert("Nilai harus lebih besar dari 0.");
+                    return;
+                }
+
+                let hariPerMinggu = Math.round(hariPerBulan / 4.345);
+                if (hariPerMinggu < 4) hariPerMinggu = 4;
+                if (hariPerMinggu > 7) hariPerMinggu = 7;
+
+                const gajiPerHari = gajiJam * jamPerHari;
+                const gajiPerMinggu = gajiPerHari * hariPerMinggu;
+                const gajiPerBulan = gajiPerHari * hariPerBulan;
+
+                const formatRupiah = angka => 'Rp ' + Number(angka).toLocaleString('id-ID');
+
+                // Update hasil utama (safely)
+                safeSetText('resultPerJam', formatRupiah(gajiJam));
+                safeSetText('resultPerHari', formatRupiah(gajiPerHari));
+                safeSetText('resultPerMinggu', formatRupiah(gajiPerMinggu));
+                safeSetText('resultPerBulan', formatRupiah(gajiPerBulan));
+
+                // Update detail
+                safeSetText('jamHarian', jamPerHari);
+                safeSetText('hariMingguan', hariPerMinggu);
+                safeSetText('hariBulanan', hariPerBulan);
+
+                safeSetText('detailPerJam', 'Gaji dasar per jam');
+                safeSetText('detailPerHari', `Berdasarkan ${jamPerHari} jam/hari`);
+                safeSetText('detailPerMinggu', `Berdasarkan ${hariPerMinggu} hari/minggu`);
+                safeSetText('detailPerBulan', `Berdasarkan ${hariPerBulan} hari/bulan`);
+
+                // Update calculation details
+                safeSetText('calcGajiJam', formatRupiah(gajiJam));
+                safeSetText('calcJamHari', `${jamPerHari} jam`);
+                safeSetText('calcGajiHari', formatRupiah(gajiPerHari));
+                safeSetText('calcHariBulan', `${hariPerBulan} hari`);
+                safeSetText('calcGajiBulan', formatRupiah(gajiPerBulan));
+
+                // Update overtime fields only if exist (prevent error)
+                const maybeSet = (id, value) => {
+                    const el = document.getElementById(id);
+                    if (el) el.textContent = value;
+                };
+
+                maybeSet('overtimeWeekday', formatRupiah(gajiJam * 1.5));
+                maybeSet('overtimeWeekend', formatRupiah(gajiJam * 2));
+                maybeSet('overtimeHoliday', formatRupiah(gajiJam * 3));
+                maybeSet('overtimeNight', formatRupiah(gajiJam * 1.5));
+
+                // Show results (if elements exist)
+                const placeholder = document.getElementById('resultPlaceholder');
+                const results = document.getElementById('resultsContainer');
+                if (placeholder) placeholder.style.display = 'none';
+                if (results) results.style.display = 'block';
+
+                if (results) results.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            };
+
+            // ======= Keyboard Enter triggers hitung =======
+            document.addEventListener('keypress', function (e) {
+                if (e.key === 'Enter') {
+                    // prevent default form submit if any
+                    e.preventDefault();
+                    window.hitung();
+                }
+            });
+
+            // ======= Auto-focus & demo value =======
+            gajiInput.focus();
+            // trigger hitung demo setelah load singkat
+            setTimeout(() => {
+                if (gajiInput.value) window.hitung();
+            }, 300);
+        });
+    </script>
+
+
+</body>
+
+</html>

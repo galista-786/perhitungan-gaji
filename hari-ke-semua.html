@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- =======================
+         SEO: TITLE + DESCRIPTION
+         ======================= -->
+    <title>Kalkulator Gaji Harian ke Bulanan, Mingguan, Jam — Lengkap dengan UMK 2025</title>
+    <meta name="description"
+        content="Kalkulator gaji harian paling lengkap! Hitung gaji per jam, per minggu, per bulan, dan bandingkan dengan UMK 2025 seluruh Indonesia. Akurat & mudah digunakan.">
+    <meta name="keywords"
+        content="kalkulator gaji harian, hitung gaji harian, konversi gaji harian ke bulanan, gaji per jam, gaji per minggu, UMK 2025, UMR 2025, upah harian Indonesia, Taaho Tools">
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://tools.taaho.id/hari-ke-semua.html">
+
+    <!-- =======================
+         SOCIAL MEDIA: OPEN GRAPH
+         ======================= -->
+    <meta property="og:title" content="Kalkulator Gaji Harian → Jam, Minggu, Bulan (UMK 2025)">
+    <meta property="og:description"
+        content="Konversi gaji harian ke gaji per jam, mingguan, bulanan. Bandingkan dengan UMK semua provinsi 2025. Mudah, cepat, akurat.">
+    <meta property="og:url" content="https://tools.taaho.id/hari-ke-semua.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Taaho Tools">
+    <meta property="og:image" content="https://tools.taaho.id/assets/img/preview-harian.png">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Kalkulator Gaji Harian → Jam, Minggu, Bulan">
+    <meta name="twitter:description" content="Hitung gaji harian ke bulanan + bandingkan dengan UMK Indonesia 2025.">
+    <meta name="twitter:image" content="https://tools.taaho.id/assets/img/preview-harian.png">
+
+    <!-- =======================
+         STRUCTURED DATA / SCHEMA
+         ======================= -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "Kalkulator Gaji Harian",
+        "description": "Kalkulator untuk mengubah gaji harian menjadi gaji per jam, mingguan, dan bulanan, serta membandingkan dengan UMK 2025 seluruh Indonesia.",
+        "url": "https://tools.taaho.id/hari-ke-semua.html",
+        "publisher": {
+            "@type": "Organization",
+            "name": "Taaho Tools",
+            "url": "https://taaho.id",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://taaho.id/logo.png"
+            }
+        },
+        "mainEntity": {
+            "@type": "Calculator",
+            "name": "Kalkulator Konversi Gaji Harian",
+            "description": "Menghitung gaji per jam, mingguan dan bulanan berdasarkan gaji harian. Termasuk perbandingan UMK 2025.",
+            "applicationCategory": "FinanceApplication"
+        }
+    }
+    </script>
+    <link rel="icon" type="image/png" href="icon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-brown: #8B4513;
+            --light-brown: #A0522D;
+            --dark-brown: #654321;
+            --contrast-cream: #FFF8DC;
+            --contrast-gold: #D4AF37;
+            --contrast-teal: #20B2AA;
+            --light-gray: #F5F5F5;
+            --dark-gray: #333333;
+            --white: #FFFFFF;
+            --shadow: 0 4px 12px rgba(139, 69, 19, 0.15);
+            --success-green: #28a745;
+            --warning-red: #dc3545;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--light-gray);
+            color: var(--dark-gray);
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(to right, var(--primary-brown), var(--dark-brown));
+            color: var(--white);
+            padding: 1.5rem 0;
+            box-shadow: var(--shadow);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo i {
+            font-size: 2.2rem;
+            color: var(--contrast-gold);
+        }
+
+        .logo h1 {
+            font-size: 1.8rem;
+            font-weight: 700;
+        }
+
+        .logo span {
+            color: var(--contrast-gold);
+        }
+
+        .tagline {
+            font-size: 1rem;
+            opacity: 0.9;
+            margin-top: 5px;
+        }
+
+        /* Navigation */
+        .main-nav {
+            background-color: var(--light-brown);
+            padding: 0.8rem 0;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 500;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            transition: background-color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+
+        .nav-links a.active {
+            background-color: var(--contrast-gold);
+            color: var(--dark-brown);
+        }
+
+        /* Main Content */
+        main {
+            flex: 1;
+            padding: 3rem 0;
+        }
+
+        .page-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .page-header h2 {
+            color: var(--dark-brown);
+            font-size: 2.2rem;
+            margin-bottom: 1rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .page-header h2:after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 4px;
+            background-color: var(--contrast-teal);
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 2px;
+        }
+
+        .page-header p {
+            max-width: 700px;
+            margin: 1rem auto 0;
+            color: var(--dark-gray);
+            font-size: 1.1rem;
+        }
+
+        /* Calculator Container */
+        .calculator-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        @media (max-width: 992px) {
+            .calculator-container {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+        }
+
+        /* Form Section */
+        .form-section {
+            background-color: var(--white);
+            border-radius: 12px;
+            padding: 2.5rem;
+            box-shadow: var(--shadow);
+        }
+
+        .form-section h3 {
+            color: var(--dark-brown);
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.8rem;
+            border-bottom: 2px solid var(--contrast-cream);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--dark-brown);
+            font-weight: 500;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--contrast-teal);
+            box-shadow: 0 0 0 3px rgba(32, 178, 170, 0.1);
+        }
+
+        .input-with-icon {
+            position: relative;
+        }
+
+        .input-icon {
+            position: absolute;
+            left: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--primary-brown);
+        }
+
+        .input-with-icon .form-control {
+            padding-left: 45px;
+        }
+
+        /* Info Box */
+        .info-box {
+            background-color: var(--contrast-cream);
+            border-left: 4px solid var(--contrast-teal);
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 0 8px 8px 0;
+            font-size: 0.95rem;
+        }
+
+        .info-box h4 {
+            color: var(--dark-brown);
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        /* Button */
+        .btn {
+            display: inline-block;
+            background-color: var(--primary-brown);
+            color: var(--white);
+            padding: 12px 30px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.3s ease;
+            border: none;
+            cursor: pointer;
+            text-align: center;
+        }
+
+        .btn:hover {
+            background-color: var(--light-brown);
+        }
+
+        .btn-block {
+            width: 100%;
+            padding: 14px;
+            font-size: 1.1rem;
+        }
+
+        .btn-calculate {
+            background-color: var(--contrast-teal);
+        }
+
+        .btn-calculate:hover {
+            background-color: #1a9c96;
+        }
+
+        /* Result Section */
+        .result-section {
+            background-color: var(--white);
+            border-radius: 12px;
+            padding: 2.5rem;
+            box-shadow: var(--shadow);
+        }
+
+        .result-section h3 {
+            color: var(--dark-brown);
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.8rem;
+            border-bottom: 2px solid var(--contrast-cream);
+        }
+
+        .result-placeholder {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 300px;
+            color: #888;
+            text-align: center;
+        }
+
+        .result-placeholder i {
+            font-size: 4rem;
+            color: #ddd;
+            margin-bottom: 1rem;
+        }
+
+        /* Results Display */
+        .results-container {
+            display: none;
+        }
+
+        .result-item {
+            margin-bottom: 1.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid #eee;
+        }
+
+        .result-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .result-label {
+            color: var(--dark-gray);
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        .result-value {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--dark-brown);
+        }
+
+        .result-detail {
+            font-size: 0.9rem;
+            color: #666;
+            margin-top: 0.3rem;
+        }
+
+        /* Status Box */
+        .status-box {
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-top: 1.5rem;
+            text-align: center;
+        }
+
+        .status-good {
+            background-color: rgba(40, 167, 69, 0.1);
+            border: 1px solid rgba(40, 167, 69, 0.3);
+            color: var(--success-green);
+        }
+
+        .status-warning {
+            background-color: rgba(220, 53, 69, 0.1);
+            border: 1px solid rgba(220, 53, 69, 0.3);
+            color: var(--warning-red);
+        }
+
+        /* Comparison Section */
+        .comparison-section {
+            background-color: var(--contrast-cream);
+            border-radius: 12px;
+            padding: 2.5rem;
+            margin-top: 2rem;
+            box-shadow: var(--shadow);
+        }
+
+        .comparison-section h3 {
+            color: var(--dark-brown);
+            font-size: 1.5rem;
+            padding-bottom: 0.8rem;
+            border-bottom: 2px solid var(--primary-brown);
+        }
+
+        .comparison-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .comparison-item {
+            background-color: var(--white);
+            padding: 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .comparison-icon {
+            font-size: 2rem;
+            color: var(--primary-brown);
+            margin-bottom: 1rem;
+        }
+
+        .comparison-title {
+            font-weight: 600;
+            color: var(--dark-brown);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Tips Section */
+        .tips-section {
+            background-color: var(--white);
+            border-radius: 12px;
+            padding: 2.5rem;
+            margin-top: 2rem;
+            box-shadow: var(--shadow);
+        }
+
+        .tips-section h3 {
+            color: var(--dark-brown);
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.8rem;
+            border-bottom: 2px solid var(--contrast-teal);
+        }
+
+        .tips-list {
+            list-style: none;
+        }
+
+        .tips-list li {
+            margin-bottom: 1.2rem;
+            padding-left: 2.5rem;
+            position: relative;
+        }
+
+        .tips-list li:before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            top: 0;
+            background-color: var(--contrast-teal);
+            color: var(--white);
+            width: 1.8rem;
+            height: 1.8rem;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark-brown);
+            color: var(--white);
+            padding: 2.5rem 0 1.5rem;
+            margin-top: auto;
+        }
+
+        .footer-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 30px;
+            margin-bottom: 2rem;
+        }
+
+        .footer-column {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .footer-column h4 {
+            color: var(--contrast-gold);
+            margin-bottom: 1.2rem;
+            font-size: 1.2rem;
+        }
+
+        .footer-column ul {
+            list-style: none;
+        }
+
+        .footer-column ul li {
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-column a {
+            color: var(--contrast-cream);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-column a:hover {
+            color: var(--contrast-teal);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+                gap: 20px;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 1rem;
+            }
+
+            .page-header h2 {
+                font-size: 1.8rem;
+            }
+
+            .form-section,
+            .result-section,
+            .comparison-section,
+            .tips-section {
+                padding: 1.5rem;
+            }
+
+            .footer-content {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-calculator"></i>
+                    <div>
+                        <h1>Taaho <span>Tools</span></h1>
+                        <p class="tagline">Kalkulator Gaji & THR Indonesia</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="container">
+            <ul class="nav-links">
+                <li><a href="index.php">Beranda</a></li>
+                <li><a href="tentang-kami.html">Tentang Kami</a></li>
+                <li><a href="kebijakan-privasi.html">Kebijakan Privasi</a></li>
+                <li><a href="syarat-penggunaan.html">Syarat Penggunaan</a></li>
+                <li><a href="kontak.php">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container">
+        <div class="page-header">
+            <h2 style="margin-top: 20px;">Kalkulator Gaji Harian → Semua</h2>
+            <p>Konversikan gaji harian Anda ke bentuk per jam, per minggu, dan per bulan. Bandingkan juga dengan UMK
+                (Upah Minimum Kabupaten/Kota) di seluruh Indonesia.</p>
+        </div>
+
+        <div class="calculator-container">
+            <!-- Form Input Section -->
+            <div class="form-section">
+                <h3><i class="fas fa-edit"></i> Masukkan Data Gaji Harian</h3>
+
+                <div class="form-group">
+                    <label for="gajiPerHari">Gaji per Hari (Rp)</label>
+                    <div class="input-with-icon">
+                        <i class="fas fa-money-bill-wave input-icon"></i>
+                        <input type="text" id="gajiPerHari" class="form-control" placeholder="Contoh: 200.000" required>
+                    </div>
+                    <small class="result-detail">Masukkan upah harian yang Anda terima</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="jamPerHari">Jam Kerja per Hari</label>
+                    <div class="input-with-icon">
+                        <i class="fas fa-clock input-icon"></i>
+                        <input type="number" id="jamPerHari" class="form-control" value="8" min="1" max="24">
+                    </div>
+                    <small class="result-detail">Standar: 8 jam kerja per hari</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="hariKerjaBulan">Hari Kerja per Bulan</label>
+                    <div class="input-with-icon">
+                        <i class="fas fa-calendar-alt input-icon"></i>
+                        <input type="number" id="hariKerjaBulan" class="form-control" value="22" min="1" max="31">
+                    </div>
+                    <small class="result-detail">Standar: 22 hari kerja per bulan</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="provinsi">Pilih Provinsi (UMK)</label>
+                    <select id="provinsi" class="form-control">
+                        <option value="">-- Pilih Provinsi (Opsional) --</option>
+                    </select>
+                    <small class="result-detail">Pilih untuk membandingkan dengan Upah Minimum</small>
+                </div>
+
+                <div class="info-box">
+                    <h4><i class="fas fa-info-circle"></i> Informasi UMK</h4>
+                    <p>
+                        <i>Catatan: Data UMK yang digunakan pada kalkulator ini bersumber dari MetroTV News
+                            (https://www.metrotvnews.com/read/kM6CRLMl-ini-daftar-umr-2025-di-seluruh-provinsi-indonesia).
+                            Data dapat berubah sesuai kebijakan resmi pemerintah masing-masing daerah.</i>
+                    </p>
+                </div>
+
+                <div class="info-box">
+                    <h4><i class="fas fa-info-circle"></i> Informasi Gaji Harian</h4>
+                    <p>
+                        Gaji harian umumnya diterima oleh pekerja harian lepas, freelancer, atau pekerja kontrak harian.
+                        Pastikan Anda memahami komponen upah dan hak-hak Anda sesuai dengan peraturan ketenagakerjaan
+                        yang berlaku.
+                    </p>
+                </div>
+
+                <button type="button" onclick="hitung()" class="btn btn-block btn-calculate">
+                    <i class="fas fa-calculator"></i> Hitung Konversi Gaji
+                </button>
+            </div>
+
+            <!-- Result Section -->
+            <div class="result-section">
+                <h3><i class="fas fa-chart-line"></i> Hasil Perhitungan</h3>
+
+                <div id="resultPlaceholder" class="result-placeholder">
+                    <i class="fas fa-chart-bar"></i>
+                    <h4>Hasil akan ditampilkan di sini</h4>
+                    <p>Masukkan data gaji harian Anda dan klik tombol "Hitung Konversi Gaji"</p>
+                </div>
+
+                <div id="resultsContainer" class="results-container">
+                    <div class="result-item">
+                        <span class="result-label">Gaji per Jam</span>
+                        <div class="result-value" id="resultPerJam">Rp 0</div>
+                        <div class="result-detail">Berdasarkan <span id="jamPerHariText">0</span> jam kerja per hari
+                        </div>
+                    </div>
+
+                    <div class="result-item">
+                        <span class="result-label">Gaji per Hari</span>
+                        <div class="result-value" id="resultHarian">Rp 0</div>
+                        <div class="result-detail">Gaji harian yang Anda masukkan</div>
+                    </div>
+
+                    <div class="result-item">
+                        <span class="result-label">Gaji per Minggu</span>
+                        <div class="result-value" id="resultMingguan">Rp 0</div>
+                        <div class="result-detail">Estimasi <span id="hariPerMingguText">0</span> hari kerja per minggu
+                        </div>
+                    </div>
+
+                    <div class="result-item">
+                        <span class="result-label">Gaji per Bulan</span>
+                        <div class="result-value" id="resultBulanan">Rp 0</div>
+                        <div class="result-detail">Berdasarkan <span id="hariKerjaText">0</span> hari kerja per bulan
+                        </div>
+                    </div>
+
+                    <div id="umkResult" style="display: none;">
+                        <div class="result-item">
+                            <span class="result-label">UMK Provinsi</span>
+                            <div class="result-value" id="umkValue">Rp 0</div>
+                            <div class="result-detail" id="umkProvinsi">-</div>
+                        </div>
+
+                        <div id="statusContainer">
+                            <!-- Status akan ditampilkan di sini -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Comparison Section -->
+        <div class="comparison-section">
+            <h3><i class="fas fa-balance-scale"></i> Keuntungan dan Kekurangan Gaji Harian</h3>
+            <p>Memahami karakteristik sistem pembayaran gaji harian membantu Anda membuat keputusan yang tepat dalam
+                pekerjaan.</p>
+
+            <div class="comparison-grid">
+                <div class="comparison-item">
+                    <div class="comparison-icon">
+                        <i class="fas fa-thumbs-up"></i>
+                    </div>
+                    <h4 class="comparison-title">Keuntungan</h4>
+                    <ul style="text-align: left; list-style: none; padding: 0;">
+                        <li>✓ Fleksibilitas waktu kerja</li>
+                        <li>✓ Pembayaran lebih cepat</li>
+                        <li>✓ Cocok untuk pekerjaan sementara</li>
+                        <li>✓ Tidak terikat kontrak panjang</li>
+                    </ul>
+                </div>
+
+                <div class="comparison-item">
+                    <div class="comparison-icon">
+                        <i class="fas fa-thumbs-down"></i>
+                    </div>
+                    <h4 class="comparison-title">Kekurangan</h4>
+                    <ul style="text-align: left; list-style: none; padding: 0;">
+                        <li>✗ Tidak ada jaminan kerja tetap</li>
+                        <li>✗ Biasanya tidak ada tunjangan</li>
+                        <li>✗ Tidak ada cuti berbayar</li>
+                        <li>✗ Pendapatan tidak stabil</li>
+                    </ul>
+                </div>
+
+                <div class="comparison-item">
+                    <div class="comparison-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h4 class="comparison-title">Tips untuk Pekerja Harian</h4>
+                    <p>Selalu catat hari kerja, negosiasikan upah yang jelas, simpan bukti pembayaran, dan pahami hak
+                        Anda sesuai peraturan ketenagakerjaan setempat.</p>
+                </div>
+
+                <div class="comparison-item">
+                    <div class="comparison-icon">
+                        <i class="fas fa-file-contract"></i>
+                    </div>
+                    <h4 class="comparison-title">Hak Pekerja Harian</h4>
+                    <p>Meski bekerja harian, Anda berhak atas upah yang sesuai, perlindungan keselamatan kerja, dan
+                        pembayaran tepat waktu sesuai kesepakatan.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tips Section -->
+        <div class="tips-section" style="margin-bottom: 40px;">
+            <h3><i class="fas fa-gem"></i> Tips Negosiasi Gaji Harian</h3>
+            <p>Berikut adalah beberapa tips untuk mendapatkan gaji harian yang lebih baik:</p>
+
+            <ul class="tips-list">
+                <li><strong>Riset standar upah:</strong> Selalu riset terlebih dahulu standar upah untuk posisi dan
+                    lokasi Anda sebelum bernegosiasi.</li>
+                <li><strong>Soroti keahlian:</strong> Tekankan keahlian khusus atau pengalaman yang membuat Anda lebih
+                    berharga daripada kandidat lainnya.</li>
+                <li><strong>Ajukan angka spesifik:</strong> Daripada mengatakan "saya ingin gaji lebih baik", ajukan
+                    angka spesifik berdasarkan riset dan kualifikasi Anda.</li>
+                <li><strong>Pertimbangkan benefit lain:</strong> Jika upah tidak bisa dinaikkan, tanyakan tentang
+                    benefit lain seperti jam kerja fleksibel atau kesempatan pelatihan.</li>
+                <li><strong>Buat catatan kerja:</strong> Selalu dokumentasikan hari kerja dan tugas yang diselesaikan
+                    untuk referensi negosiasi di masa depan.</li>
+            </ul>
+
+            <div class="info-box" style="margin-top: 1.5rem;">
+                <h4><i class="fas fa-exclamation-circle"></i> Penting!</h4>
+                <p>Pastikan kesepakatan upah harian dibuat secara tertulis atau setidaknya ada bukti komunikasi yang
+                    jelas untuk menghindari masalah di kemudian hari.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>Taaho Tools</h4>
+                    <p>Platform kalkulator gaji dan THR terlengkap di Indonesia. Memberikan solusi perhitungan yang
+                        akurat dan mudah digunakan.</p>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Kalkulator</h4>
+                    <ul>
+                        <li><a href="bulan-ke-semua.html">Konversi Gaji Bulanan</a></li>
+                        <li><a href="hari-ke-semua.html">Konversi Gaji Harian</a></li>
+                        <li><a href="jam-ke-semua.html">Konversi Gaji Per Jam</a></li>
+                        <li><a href="hitung-thr.html">Kalkulator THR</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Informasi</h4>
+                    <ul>
+                        <li><a href="tentang-kami.html">Tentang Kami</a></li>
+                        <li><a href="kebijakan-privasi.html">Kebijakan Privasi</a></li>
+                        <li><a href="syarat-penggunaan.html">Syarat Penggunaan</a></li>
+                        <li><a href="kontak.php">Kontak</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <p>&copy; 2025 Taaho Tools. Dibuat oleh <a href="https://taaho.id/"
+                        style="text-decoration: none; color: #FFD700;">Galista Haidir | Taaho.id</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // ========================================
+        // FORMAT RUPIAH OTOMATIS
+        // ========================================
+        function formatRupiahInput(value) {
+            return value.replace(/\D/g, "")  // hanya angka
+                .replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+        }
+
+        const gajiInput = document.getElementById("gajiPerHari");
+
+        gajiInput.addEventListener("input", function () {
+            let angka = this.value.replace(/\D/g, ""); // ambil angka saja
+            this.value = formatRupiahInput(angka);     // tampilkan versi bertitik
+        });
+
+        // Ambil angka asli tanpa titik
+        function getNumberFromInput(id) {
+            return parseFloat(document.getElementById(id).value.replace(/\./g, "")) || 0;
+        }
+    </script>
+
+    <script>
+        // =============================
+        // DATA UMK INDONESIA
+        // =============================
+        const umkData = {
+            "Aceh": 3685616,
+            "Sumatra Utara": 2992559,
+            "Sumatra Barat": 2994193,
+            "Sumatra Selatan": 3681571,
+            "Kepulauan Riau": 3623654,
+            "Riau": 3508776,
+            "Lampung": 2893070,
+            "Bengkulu": 2670039,
+            "Jambi": 3234535,
+            "Bangka Belitung": 3876600,
+            "Banten": 2905119,
+            "DKI Jakarta": 5396761,
+            "Jawa Barat": 2191232,
+            "Jawa Tengah": 2169349,
+            "Jawa Timur": 2305985,
+            "DIY Yogyakarta": 2264080,
+            "Bali": 2996561,
+            "Nusa Tenggara Timur": 2328969,
+            "Nusa Tenggara Barat": 2602931,
+            "Kalimantan Barat": 2878286,
+            "Kalimantan Tengah": 3473621,
+            "Kalimantan Selatan": 3496195,
+            "Kalimantan Utara": 3580160,
+            "Kalimantan Timur": 3579313,
+            "Sulawesi Utara": 3775425,
+            "Sulawesi Tengah": 2915000,
+            "Sulawesi Tenggara": 3073551,
+            "Sulawesi Selatan": 3657527,
+            "Sulawesi Barat": 3104430,
+            "Gorontalo": 3221731,
+            "Maluku Utara": 3408000,
+            "Maluku": 3141700,
+            "Papua": 4285850,
+            "Papua Barat": 3615000,
+            "Papua Tengah": 4285848,
+            "Papua Pegunungan": 4285847,
+            "Papua Selatan": 4285850,
+            "Papua Barat Daya": 3614000
+        };
+
+        // Isi dropdown provinsi
+        const provinsiSelect = document.getElementById("provinsi");
+        for (let p in umkData) {
+            let opt = document.createElement("option");
+            opt.value = p;
+            opt.textContent = `${p} - Rp ${umkData[p].toLocaleString('id-ID')}`;
+            provinsiSelect.appendChild(opt);
+        }
+
+
+        // =============================
+        // FUNGSI HITUNG
+        // =============================
+        function hitung() {
+
+            const gajiPerHari = getNumberFromInput("gajiPerHari");
+            const jamPerHari = parseFloat(document.getElementById("jamPerHari").value);
+            const hariKerjaBulan = parseFloat(document.getElementById("hariKerjaBulan").value);
+            const provinsi = document.getElementById("provinsi").value;
+
+            if (!gajiPerHari || !jamPerHari || !hariKerjaBulan) {
+                alert("Mohon isi semua input wajib.");
+                return;
+            }
+
+            if (gajiPerHari <= 0 || jamPerHari <= 0 || hariKerjaBulan <= 0) {
+                alert("Nilai harus lebih besar dari 0.");
+                return;
+            }
+
+            const gajiPerJam = gajiPerHari / jamPerHari;
+            const rawHariPerMinggu = hariKerjaBulan / 4.33;
+
+            let hariKerjaPerMinggu = 0;
+            if (rawHariPerMinggu < 4.5) hariKerjaPerMinggu = 4;
+            else if (rawHariPerMinggu < 5.5) hariKerjaPerMinggu = 5;
+            else if (rawHariPerMinggu < 6.5) hariKerjaPerMinggu = 6;
+            else hariKerjaPerMinggu = 7;
+
+            const gajiPerMinggu = gajiPerHari * hariKerjaPerMinggu;
+            const gajiPerBulan = gajiPerHari * hariKerjaBulan;
+
+            const umk = provinsi ? umkData[provinsi] : null;
+
+            const formatRupiah = (angka) => 'Rp ' + angka.toLocaleString('id-ID');
+
+            document.getElementById('resultPerJam').textContent = formatRupiah(gajiPerJam);
+            document.getElementById('resultHarian').textContent = formatRupiah(gajiPerHari);
+            document.getElementById('resultMingguan').textContent = formatRupiah(gajiPerMinggu);
+            document.getElementById('resultBulanan').textContent = formatRupiah(gajiPerBulan);
+
+            document.getElementById('jamPerHariText').textContent = jamPerHari;
+            document.getElementById('hariPerMingguText').textContent = hariKerjaPerMinggu;
+            document.getElementById('hariKerjaText').textContent = hariKerjaBulan;
+
+            document.getElementById('resultPlaceholder').style.display = 'none';
+            document.getElementById('resultsContainer').style.display = 'block';
+
+            if (umk !== null && provinsi) {
+                document.getElementById('umkResult').style.display = 'block';
+                document.getElementById('umkValue').textContent = formatRupiah(umk);
+                document.getElementById('umkProvinsi').textContent = provinsi;
+
+                const statusContainer = document.getElementById('statusContainer');
+
+                let statusHTML = "";
+
+                if (gajiPerBulan > umk) {
+                    const selisih = gajiPerBulan - umk;
+                    const persentase = ((selisih / umk) * 100).toFixed(1);
+
+                    statusHTML = `
+                    <div class="status-box status-good">
+                        <h4><i class="fas fa-check-circle"></i> Gaji Bulanan Anda di atas UMK</h4>
+                        <p>Gaji bulanan Anda <b>${formatRupiah(selisih)}</b> lebih tinggi dari UMK ${provinsi}</p>
+                        <p><b>${persentase}%</b> di atas upah minimum</p>
+                    </div>
+                `;
+                } else {
+                    const selisih = umk - gajiPerBulan;
+                    const persentase = ((selisih / umk) * 100).toFixed(1);
+
+                    statusHTML = `
+                    <div class="status-box status-warning">
+                        <h4><i class="fas fa-exclamation-triangle"></i> Gaji Bulanan Anda di bawah UMK</h4>
+                        <p>Gaji bulanan Anda <b>${formatRupiah(selisih)}</b> lebih rendah dari UMK ${provinsi}</p>
+                        <p><b>${persentase}%</b> di bawah upah minimum</p>
+                    </div>
+                `;
+                }
+
+                statusContainer.innerHTML = statusHTML;
+
+            } else {
+                document.getElementById('umkResult').style.display = 'none';
+            }
+
+            document.getElementById('resultsContainer').scrollIntoView({
+                behavior: 'smooth',
+                block: 'nearest'
+            });
+        }
+
+
+        // ENTER → HITUNG
+        document.addEventListener('keypress', function (e) {
+            if (e.key === 'Enter') hitung();
+        });
+
+        // AUTO FOCUS
+        document.getElementById('gajiPerHari').focus();
+
+    </script>
+
+</body>
+
+</html>
